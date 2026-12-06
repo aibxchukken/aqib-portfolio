@@ -1,26 +1,582 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#6d19e8"><meta name="description" content="Mohammed Aqib — Developer, Graphic Designer, Photographer and Editor.">
-  <title>Mohammed Aqib — Portfolio</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6d19e8">
+  <meta name="description" content="Mohammed Aqib — Developer, Graphic Designer, Photographer and Editor.">
+  <title>Mohammed Aqib — Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090414'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%238c4cff' stroke-width='2.5'/%3E%3Ctext x='15' y='46' font-family='Arial Black,sans-serif' font-weight='900' font-size='38' fill='%23ffffff'%3EA%3C/text%3E%3Ccircle cx='48' cy='43' r='4.5' fill='%238c4cff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="backdrop"></div><div class="site-shell">
-    <header class="top-nav"><a class="brand" href="#home">A<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav id="nav"><a class="active" href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#social-work">Socials</a><a href="#contact">Contact</a></nav></header>
+  <!-- Cinematic Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-glow"></div>
+    <div class="preloader-inner">
+      <div class="preloader-brand">A<span>.</span></div>
+      <div class="preloader-meta">
+        <span>Mohammed Aqib</span>
+        <span class="preloader-dot">·</span>
+        <span id="preloader-percent">0%</span>
+      </div>
+      <div class="preloader-bar">
+        <div id="preloader-fill" class="preloader-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top scroll progress bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div id="scroll-progress" class="scroll-progress-fill"></div>
+  </div>
+
+  <!-- Deep purple animated aurora & cursor spotlight backdrop -->
+  <div class="backdrop" aria-hidden="true">
+    <div class="editorial-grid"></div>
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+    <div id="cursor-spotlight" class="cursor-spotlight"></div>
+  </div>
+
+  <div class="site-shell">
+    <!-- Sticky Glass Navigation -->
+    <header class="top-nav" id="top-nav">
+      <a class="brand" href="#home" aria-label="Mohammed Aqib Home">A<span>.</span></a>
+      <nav id="nav" aria-label="Primary navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Projects</a>
+        <a href="#social-work">Socials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Hire / Connect</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
+        <span class="menu-icon-open" aria-hidden="true">☰</span>
+      </button>
+    </header>
+
     <main>
-      <section class="hero panel" id="home"><div class="hero-orb"></div><div class="hero-copy"><p class="eyebrow">PORTFOLIO · 2026</p><h1>Mohammed<br><span>Aqib.</span></h1><p class="hero-intro">Python Developer · Django Developer · Flutter Developer · Graphic Designer · Videographer · Photographer · Editor</p><div class="socials" aria-label="Social links"><a href="https://www.linkedin.com/in/aqibacs" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a><a href="https://www.instagram.com/aibx.exe" target="_blank" rel="noreferrer" aria-label="Instagram">◎</a><a href="https://wa.me/918089500239" target="_blank" rel="noreferrer" aria-label="WhatsApp">◉</a><a href="mailto:kmcshibu3@gmail.com" aria-label="Email">✉</a></div></div><img class="hero-photo" src="assets/hero.png" alt="Mohammed Aqib portrait"><div class="hero-connect"><p class="connect-label">LET’S CONNECT</p><h2>Let’s build<br>something<br>great, <span>together.</span></h2><a class="talk-button" href="https://wa.me/918089500239?text=Hello%20Aqib%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noreferrer"><span class="whatsapp-mark">◉</span> Let’s Talk <span class="talk-arrow">→</span></a></div><div class="hero-index">01 / 04</div></section>
-      <section class="about section" id="about"><div class="section-label">// ABOUT</div><div class="about-heading"><p class="muted">Curiosity, creativity<br>and code.</p><h2>Capturing stories,<br>building experiences.</h2></div><div class="about-grid"><div class="about-image"><img src="assets/hero.png" alt="Mohammed Aqib portrait"><span class="image-tag">AIBX · CREATIVE & TECH</span></div><div class="about-text"><p>I am a second-year student passionate about building digital products and creating visual stories. I have 2+ years of coding experience and 6+ years of photography and video experience.</p><p>I currently work with Lyntora Perfumes and Targital, and I run Argon Studio. I combine development skills in Python, Django, HTML, CSS, JavaScript and Flutter with a long-standing interest in photography and video.</p><div class="facts"><div><small>EXPERIENCE</small><strong>Coding · 2+ years<br>Photo & Video · 6+ years</strong></div><div><small>CURRENT WORK</small><strong>Lyntora Perfumes · Cyber XL Labs</strong></div><div><small>Co-Founder</small><strong><a href="https://argonstudio.site/" target="_blank" rel="noreferrer">Argon Studio ↗</a></strong></div><div><small>LOCATION</small><strong>Vengara, Malappuram<br>Kerala, India</strong></div><div><small>LANGUAGES</small><strong>English · Malayalam</strong></div><div><small>EDUCATION</small><strong>Diploma · 2nd Year</strong></div><div><small>HOBBIES</small><strong>Coding · Editing · GraphicDesign · Media</strong></div></div></div></div></section>
-      <section class="skills section" id="skills"><div class="section-label">// WHAT I DO</div><div class="skills-title"><h2>Skills that make<br>ideas happen.</h2><p>Technical development meets visual creativity.</p></div><div class="skill-grid"><article class="skill-card"><span>01</span><h3>Development</h3><p>Python · Django · HTML · CSS · JavaScript · Flutter</p></article><article class="skill-card"><span>02</span><h3>Visual Design</h3><p>Graphic Design · Branding · Social Media Creatives</p></article><article class="skill-card"><span>03</span><h3>Photo & Video</h3><p>Photography · Videography · Video Editing</p></article><article class="skill-card"><span>04</span><h3>Creative Tech</h3><p>Exploring tools, workflows and new technologies</p></article></div></section>
-      <section class="work section" id="work"><div class="section-label">// MY PROJECTS</div><div class="work-heading"><h2>Selected projects,<br>built with purpose.</h2><p>Live websites, e-commerce and app projects.</p></div><div class="project-grid">
-        <article class="project project-purple"><a class="project-link" href="https://argonstudio.site/" target="_blank" rel="noreferrer"><div class="project-art code-art"><span>AS<span class="dot">.</span></span><small>STUDIO / WEBSITE ↗</small></div><h3>Argon Studio</h3><p>Website · Studio / Creative</p></a></article>
-        <article class="project project-green"><a class="project-link" href="https://www.ishqmatrimony.com/" target="_blank" rel="noreferrer"><div class="project-art design-art"><span>ISHQ</span><small>MATRIMONY / WEBSITE ↗</small></div><h3>Ishq Matrimony</h3><p>Website · Matrimony platform</p></a></article>
-        <article class="project project-blue"><a class="project-link" href="https://lyntoraperfumes.com/" target="_blank" rel="noreferrer"><div class="project-art camera-art"><span>LYNTORA</span><small>E-COMMERCE / WEBSITE ↗</small></div><h3>Lyntora Perfumes</h3><p>E-commerce · Perfume store</p></a></article>
-        <article class="project project-purple"><div class="project-art app-art"><span>SV</span><small>MOBILE APP</small></div><h3>Smile Vacation Camp</h3><p>App project · Flutter</p></article>
-      </div><p class="work-footnote">Explore my studio and work through the live project links above.</p></section>
-      <section class="social-work section" id="social-work"><div class="section-label">// MY WORK & SOCIALS</div><div class="social-work-grid"><a href="https://www.instagram.com/argonstudioo/" target="_blank" rel="noreferrer"><span>01 / STUDIO</span><strong>Argon Studio Instagram ↗</strong><small>Creative studio · Design & digital work</small></a><a href="https://www.instagram.com/aibx.blogs/" target="_blank" rel="noreferrer"><span>02 / BLOG</span><strong>AIBX Blogs ↗</strong><small>Blogging and personal content</small></a><a href="https://www.instagram.com/lyntoraperfumes/" target="_blank" rel="noreferrer"><span>03 / MANAGEMENT</span><strong>Lyntora Perfumes ↗</strong><small>Managed brand account</small></a></div></section>
-      <section class="contact section" id="contact"><div class="section-label">// CONTACT</div><div class="contact-inner"><div><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let’s build something<br>great together.</h2><p class="muted">Have an idea, collaboration or opportunity? Get in touch.</p></div><a class="talk-button large" href="https://wa.me/918089500239?text=Hello%20Aqib%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noreferrer">Let’s Talk on WhatsApp <span>↗</span></a></div><div class="contact-links"><a href="mailto:kmcshibu3@gmail.com">kmcshibu3@gmail.com ↗</a><a href="https://www.instagram.com/aibx.exe" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.linkedin.com/in/aqibacs" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/argonstudioo/" target="_blank" rel="noreferrer">Argon Studio ↗</a><a href="https://www.instagram.com/aibx.blogs/" target="_blank" rel="noreferrer">AIBX Blogs ↗</a><a href="https://www.instagram.com/lyntoraperfumes/" target="_blank" rel="noreferrer">Lyntora Perfumes ↗</a><a href="https://wa.me/918089500239" target="_blank" rel="noreferrer">+91 8089500239 ↗</a></div></section>
-    </main><footer><a class="brand" href="#home">A<span>.</span></a><p>© <span id="year">2026</span> AQIB. All rights reserved.</p><a href="#home">BACK TO TOP ↑</a></footer>
-  </div><script src="script.js"></script>
-</body></html>
+      <!-- HERO / INTRO SECTION -->
+      <section class="hero panel" id="home">
+        <div class="hero-glow-left" aria-hidden="true"></div>
+        <div class="hero-glow-right" aria-hidden="true"></div>
+        <div class="hero-orb" aria-hidden="true"></div>
+        <canvas id="hero-3d-canvas" class="hero-3d-canvas" aria-hidden="true"></canvas>
+
+        <div class="hero-stage">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>PORTFOLIO · 2026</span>
+            </p>
+            <h1 class="hero-title" aria-label="Mohammed Aqib.">
+              <span class="title-line title-line-1">Mohammed</span>
+              <span class="title-line title-line-2">Aqib.</span>
+            </h1>
+
+            <div class="hero-role-rotator" aria-live="polite">
+              <svg class="role-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10.7l-5.8 1.9L12 18.5l-1.9-5.9L4 10.7l6.1-1.9L12 3z"/></svg>
+              <span id="rotating-role">Full-Stack &amp; Cross-Platform Developer</span>
+            </div>
+
+            <p class="hero-intro">Python Developer · Django Developer · Flutter Developer · Graphic Designer · Videographer · Photographer · Editor</p>
+
+            <div class="socials" aria-label="Social links">
+              <a href="https://www.linkedin.com/in/aqib-c" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="https://www.instagram.com/aibx.exe" target="_blank" rel="noreferrer" aria-label="Instagram" title="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              </a>
+              <a href="https://wa.me/918089500239" target="_blank" rel="noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </a>
+              <a href="mailto:kmcshibu3@gmail.com" aria-label="Email" title="Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-stage-right">
+            <div class="hero-photo-wrap">
+              <div class="hero-photo-halo" aria-hidden="true"></div>
+              <img class="hero-photo" id="hero-portrait" src="assets/hero.png" alt="Mohammed Aqib portrait">
+            </div>
+
+            <div class="hero-connect">
+              <p class="connect-label">LET’S CONNECT</p>
+              <h2>Let’s build<br>something<br>great, <span>together.</span></h2>
+              <div class="hero-cta-group">
+                <a class="talk-button btn-sheen" href="https://wa.me/918089500239?text=Hello%20Aqib%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noreferrer">
+                  <span class="whatsapp-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  </span>
+                  <span>Let’s Talk</span>
+                  <span class="talk-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="explore-button" href="#work">
+                  <span>Explore Projects</span>
+                  <span aria-hidden="true">↘</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-index">01 / 06</div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section class="about section glass-section" id="about">
+        <div class="section-label">// ABOUT</div>
+        <div class="about-heading">
+          <p class="muted">Curiosity, creativity<br>and code.</p>
+          <h2>Capturing stories,<br><span>building experiences.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image tilt-card" data-tilt="6">
+            <div class="about-image-glow" aria-hidden="true"></div>
+            <img src="assets/hero.png" alt="Mohammed Aqib portrait">
+            <span class="image-tag">AIBX · CREATIVE &amp; TECH</span>
+          </div>
+
+          <div class="about-text">
+            <p>I am a second-year student passionate about building digital products and creating visual stories. I have 2+ years of coding experience and 6+ years of photography and video experience.</p>
+            <p>I currently work with Lyntora Perfumes and Targital, and I run Argon Studio. I combine development skills in Python, Django, HTML, CSS, JavaScript and Flutter with a long-standing interest in photography and video.</p>
+
+            <div class="facts">
+              <div class="fact-item"><small>EXPERIENCE</small><strong>Coding · 2+ years<br>Photo &amp; Video · 6+ years</strong></div>
+              <div class="fact-item"><small>CURRENT WORK</small><strong>Lyntora Perfumes · Cyber XL Labs</strong></div>
+              <div class="fact-item"><small>Co-Founder</small><strong><a href="https://argonstudio.site/" target="_blank" rel="noreferrer">Argon Studio ↗</a></strong></div>
+              <div class="fact-item"><small>LOCATION</small><strong>Vengara, Malappuram<br>Kerala, India</strong></div>
+              <div class="fact-item"><small>LANGUAGES</small><strong>English · Malayalam</strong></div>
+              <div class="fact-item"><small>EDUCATION</small><strong>Diploma · 2nd Year</strong></div>
+              <div class="fact-item"><small>HOBBIES</small><strong>Coding · Editing · GraphicDesign · Media</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section class="skills section glass-section" id="skills">
+        <div class="section-label">// WHAT I DO</div>
+        <div class="skills-title">
+          <h2>Skills that make<br><span>ideas happen.</span></h2>
+          <p>Technical development meets visual creativity.</p>
+        </div>
+
+        <div class="skill-grid">
+          <article class="skill-card tilt-card" data-tilt="9">
+            <div class="skill-card-head">
+              <span>01</span>
+              <div class="skill-icon grad-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+            </div>
+            <h3>Development</h3>
+            <p>Python · Django · HTML · CSS · JavaScript · Flutter</p>
+            <div class="skill-tags">
+              <span>Python</span><span>Django</span><span>Flutter</span><span>JS</span><span>PostgreSQL</span>
+            </div>
+          </article>
+
+          <article class="skill-card tilt-card" data-tilt="9">
+            <div class="skill-card-head">
+              <span>02</span>
+              <div class="skill-icon grad-magenta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+              </div>
+            </div>
+            <h3>Visual Design</h3>
+            <p>Graphic Design · Branding · Social Media Creatives</p>
+            <div class="skill-tags">
+              <span>Branding</span><span>UI / UX</span><span>Editorial</span><span>Social</span>
+            </div>
+          </article>
+
+          <article class="skill-card tilt-card" data-tilt="9">
+            <div class="skill-card-head">
+              <span>03</span>
+              <div class="skill-icon grad-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+              </div>
+            </div>
+            <h3>Photo &amp; Video</h3>
+            <p>Photography · Videography · Video Editing</p>
+            <div class="skill-tags">
+              <span>Photography</span><span>Cinema</span><span>Color</span><span>Editing</span>
+            </div>
+          </article>
+
+          <article class="skill-card tilt-card" data-tilt="9">
+            <div class="skill-card-head">
+              <span>04</span>
+              <div class="skill-icon grad-pink" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10.7l-5.8 1.9L12 18.5l-1.9-5.9L4 10.7l6.1-1.9L12 3z"/></svg>
+              </div>
+            </div>
+            <h3>Creative Tech</h3>
+            <p>Exploring tools, workflows and new technologies</p>
+            <div class="skill-tags">
+              <span>3D Web</span><span>Motion</span><span>Cross-Platform</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- MY PROJECTS SECTION -->
+      <section class="work section" id="work">
+        <div class="section-label">// MY PROJECTS</div>
+        <div class="work-heading">
+          <h2>Selected projects,<br><span>built with purpose.</span></h2>
+          <p>Live websites, e-commerce platforms, management systems and cross-platform applications.</p>
+        </div>
+
+        <div class="project-grid">
+          <!-- PROJECT 01 — ARGON STUDIO -->
+          <article class="project project-purple tilt-card" data-tilt="7">
+            <a class="project-link" href="https://argonstudio.site/" target="_blank" rel="noreferrer">
+              <div class="project-art code-art">
+                <div class="project-art-top">
+                  <span class="project-num">01</span>
+                  <span class="project-status">LIVE ↗</span>
+                </div>
+                <div class="project-art-bottom">
+                  <span class="art-monogram">AS<span class="dot">.</span></span>
+                  <small>STUDIO / WEBSITE ↗</small>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta-row">
+                  <div>
+                    <p class="project-cat">Website · Studio / Creative</p>
+                    <h3>Argon Studio</h3>
+                  </div>
+                  <span class="project-circle-btn" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-desc">Creative studio website and digital presence.</p>
+                <div class="project-footer">
+                  <div class="tech-pills">
+                    <span>Creative Direction</span><span>Web Design</span><span>Frontend</span>
+                  </div>
+                  <span class="project-cta-text">Visit Site ↗</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- PROJECT 02 — ISHQ MATRIMONY -->
+          <article class="project project-green tilt-card" data-tilt="7">
+            <a class="project-link" href="https://www.ishqmatrimony.com/" target="_blank" rel="noreferrer">
+              <div class="project-art design-art">
+                <div class="project-art-top">
+                  <span class="project-num">02</span>
+                  <span class="project-status">LIVE ↗</span>
+                </div>
+                <div class="project-art-bottom">
+                  <span class="art-monogram">ISHQ</span>
+                  <small>MATRIMONY / WEBSITE ↗</small>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta-row">
+                  <div>
+                    <p class="project-cat">Website · Matrimony Platform</p>
+                    <h3>Ishq Matrimony</h3>
+                  </div>
+                  <span class="project-circle-btn" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-desc">Matrimony platform with a dedicated digital experience.</p>
+                <div class="project-footer">
+                  <div class="tech-pills">
+                    <span>Web Platform</span><span>Responsive UI</span><span>Deployment</span>
+                  </div>
+                  <span class="project-cta-text">Visit Site ↗</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- PROJECT 03 — LYNTORA PERFUMES -->
+          <article class="project project-blue tilt-card" data-tilt="7">
+            <a class="project-link" href="https://lyntoraperfumes.com/" target="_blank" rel="noreferrer">
+              <div class="project-art camera-art">
+                <div class="project-art-top">
+                  <span class="project-num">03</span>
+                  <span class="project-status">LIVE ↗</span>
+                </div>
+                <div class="project-art-bottom">
+                  <span class="art-monogram">LYNTORA</span>
+                  <small>E-COMMERCE / WEBSITE ↗</small>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta-row">
+                  <div>
+                    <p class="project-cat">E-commerce · Website</p>
+                    <h3>Lyntora Perfumes</h3>
+                  </div>
+                  <span class="project-circle-btn" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-desc">Complete perfume e-commerce website and online shopping experience.</p>
+                <div class="project-footer">
+                  <div class="tech-pills">
+                    <span>E-Commerce</span><span>Storefront</span><span>Checkout Flow</span>
+                  </div>
+                  <span class="project-cta-text">Visit Site ↗</span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <!-- PROJECT 04 — SMILE VACATION CAMP -->
+          <article class="project project-purple tilt-card" data-tilt="7">
+            <button type="button" class="project-link project-trigger" data-project="smile-vacation-camp">
+              <div class="project-art app-art">
+                <div class="project-art-top">
+                  <span class="project-num">04</span>
+                  <span class="project-status">MOBILE APP</span>
+                </div>
+                <div class="phone-wireframe" aria-hidden="true">
+                  <div class="phone-notch"></div>
+                  <div class="phone-lines">
+                    <span></span><span class="short"></span><span class="accent"></span>
+                  </div>
+                  <div class="phone-bar"></div>
+                </div>
+                <div class="project-art-bottom">
+                  <span class="art-monogram">SV</span>
+                  <small>MOBILE APP · FLUTTER</small>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta-row">
+                  <div>
+                    <p class="project-cat">Mobile Application · Flutter</p>
+                    <h3>Smile Vacation Camp</h3>
+                  </div>
+                  <span class="project-circle-btn" aria-hidden="true">◫</span>
+                </div>
+                <p class="project-desc">Mobile application project built using Flutter.</p>
+                <div class="project-footer">
+                  <div class="tech-pills">
+                    <span>Flutter</span><span>Dart</span><span>Android</span><span>iOS</span>
+                  </div>
+                  <span class="project-cta-text">View Details →</span>
+                </div>
+              </div>
+            </button>
+          </article>
+        </div>
+
+        <!-- PROJECT 05 — ILA FOUNDATION MANAGEMENT SYSTEM (FLAGSHIP CROSS-PLATFORM) -->
+        <article class="project-flagship tilt-card" data-tilt="4" id="ila-project">
+          <div class="flagship-grid">
+            <div class="flagship-info">
+              <div class="flagship-badges">
+                <span class="flagship-badge-primary">PROJECT 05 · FLAGSHIP SYSTEM</span>
+                <span class="flagship-badge-secondary">✦ Cross-Platform</span>
+              </div>
+              <p class="project-cat">Web Application · Mobile Application · Cross-Platform</p>
+              <h3>ILA Foundation Management System</h3>
+              <p class="flagship-desc">A comprehensive digital management ecosystem designed for foundation operations, administration, departments and organizational workflows.</p>
+
+              <div class="flagship-meta-block">
+                <small class="meta-label">TARGET PLATFORMS</small>
+                <div class="platform-pills">
+                  <span>Web Application</span>
+                  <span>Mobile Application</span>
+                  <span>Desktop Interface</span>
+                  <span>Android</span>
+                  <span>iOS</span>
+                  <span>Windows</span>
+                  <span>macOS</span>
+                </div>
+              </div>
+
+              <div class="flagship-meta-block">
+                <small class="meta-label">TECHNOLOGY STACK</small>
+                <div class="tech-stack-pills">
+                  <span>Flutter</span>
+                  <span>Dart</span>
+                  <span>Backend API</span>
+                  <span>PostgreSQL</span>
+                </div>
+              </div>
+
+              <button type="button" class="talk-button btn-sheen flagship-inspect-btn" data-project="ila-foundation">
+                <span>Inspect System Architecture</span>
+                <span class="talk-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+
+            <!-- Interactive Multi-Platform Preview -->
+            <div class="ila-preview">
+              <div class="ila-preview-header">
+                <div class="ila-live-status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span>MULTI-PLATFORM ECOSYSTEM</span>
+                </div>
+                <div class="ila-tabs" role="tablist" aria-label="ILA Foundation Management System platform preview">
+                  <button type="button" role="tab" aria-selected="true" class="ila-tab active" data-platform="web">Web</button>
+                  <button type="button" role="tab" aria-selected="false" class="ila-tab" data-platform="mobile">Mobile</button>
+                  <button type="button" role="tab" aria-selected="false" class="ila-tab" data-platform="desktop">Desktop</button>
+                </div>
+              </div>
+
+              <div class="ila-screen" id="ila-screen">
+                <div class="ila-screen-top">
+                  <div>
+                    <strong id="ila-screen-title">Web Application</strong>
+                    <span id="ila-screen-sub">Browser Admin &amp; Department Portal</span>
+                  </div>
+                  <div class="ila-screen-targets" id="ila-screen-targets">
+                    <span>Web Console</span>
+                    <span>Role-Based Access</span>
+                    <span>Live Workflow Sync</span>
+                  </div>
+                </div>
+
+                <div class="ila-metrics" id="ila-metrics">
+                  <div class="ila-metric-card">
+                    <small>Departments</small>
+                    <strong>12 Active</strong>
+                    <span class="metric-ok">✓ Operational</span>
+                  </div>
+                  <div class="ila-metric-card">
+                    <small>Admin Workflows</small>
+                    <strong>98.4% SLA</strong>
+                    <span class="metric-ok">✓ Automated</span>
+                  </div>
+                  <div class="ila-metric-card">
+                    <small>API Gateway</small>
+                    <strong>REST / JSON</strong>
+                    <span class="metric-ok">✓ Connected</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ila-arch-bar">
+                <span>Flutter &amp; Dart Core</span>
+                <span class="arch-arrow">→</span>
+                <span>Backend API</span>
+                <span class="arch-arrow">→</span>
+                <span>PostgreSQL</span>
+                <span class="arch-sep">·</span>
+                <span>Org Workflows</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <p class="work-footnote">Explore my studio and work through the live project links above.</p>
+      </section>
+
+      <!-- MY WORK & SOCIALS SECTION -->
+      <section class="social-work section glass-section" id="social-work">
+        <div class="section-label">// MY WORK &amp; SOCIALS</div>
+        <div class="social-work-grid">
+          <a class="tilt-card" data-tilt="8" href="https://www.instagram.com/argonstudioo/" target="_blank" rel="noreferrer">
+            <div class="social-card-top">
+              <span>01 / STUDIO</span>
+              <em aria-hidden="true">↗</em>
+            </div>
+            <strong>Argon Studio Instagram ↗</strong>
+            <small>Creative studio · Design &amp; digital work</small>
+          </a>
+          <a class="tilt-card" data-tilt="8" href="https://www.instagram.com/aibx.blogs/" target="_blank" rel="noreferrer">
+            <div class="social-card-top">
+              <span>02 / BLOG</span>
+              <em aria-hidden="true">↗</em>
+            </div>
+            <strong>AIBX Blogs ↗</strong>
+            <small>Blogging and personal content</small>
+          </a>
+          <a class="tilt-card" data-tilt="8" href="https://www.instagram.com/lyntoraperfumes/" target="_blank" rel="noreferrer">
+            <div class="social-card-top">
+              <span>03 / MANAGEMENT</span>
+              <em aria-hidden="true">↗</em>
+            </div>
+            <strong>Lyntora Perfumes ↗</strong>
+            <small>Managed brand account</small>
+          </a>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section class="contact section glass-section" id="contact">
+        <div class="contact-flare" aria-hidden="true"></div>
+        <div class="section-label">// CONTACT</div>
+        <div class="contact-inner">
+          <div>
+            <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+            <h2>Let’s build something<br><span>great together.</span></h2>
+            <p class="muted">Have an idea, collaboration or opportunity? Get in touch.</p>
+          </div>
+          <a class="talk-button large btn-sheen" href="https://wa.me/918089500239?text=Hello%20Aqib%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noreferrer">
+            <span>Let’s Talk on WhatsApp</span>
+            <span class="talk-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="contact-links">
+          <a href="mailto:kmcshibu3@gmail.com">kmcshibu3@gmail.com ↗</a>
+          <a href="https://www.instagram.com/aibx.exe" target="_blank" rel="noreferrer">Instagram ↗</a>
+          <a href="https://www.linkedin.com/in/aqibacs" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://www.instagram.com/argonstudioo/" target="_blank" rel="noreferrer">Argon Studio ↗</a>
+          <a href="https://www.instagram.com/aibx.blogs/" target="_blank" rel="noreferrer">AIBX Blogs ↗</a>
+          <a href="https://www.instagram.com/lyntoraperfumes/" target="_blank" rel="noreferrer">Lyntora Perfumes ↗</a>
+          <a href="https://wa.me/918089500239" target="_blank" rel="noreferrer">+91 8089500239 ↗</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#home">A<span>.</span></a>
+      <p>© <span id="year">2026</span> AQIB. All rights reserved.</p>
+      <a href="#home">BACK TO TOP ↑</a>
+    </footer>
+  </div>
+
+  <!-- Project Details / Architecture Modal -->
+  <div id="project-modal" class="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="project-modal-backdrop" id="modal-backdrop"></div>
+    <div class="project-modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">✕</button>
+      <span class="modal-eyebrow" id="modal-eyebrow"></span>
+      <h3 id="modal-title"></h3>
+      <p class="modal-category" id="modal-category"></p>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-block" id="modal-platforms-wrap">
+        <small class="meta-label">SUPPORTED PLATFORMS</small>
+        <div class="platform-pills" id="modal-platforms"></div>
+      </div>
+      <div class="modal-block">
+        <small class="meta-label">TECHNOLOGY STACK</small>
+        <div class="tech-stack-pills" id="modal-tech"></div>
+      </div>
+      <div class="modal-footer">
+        <span>Want a walkthrough or demo?</span>
+        <a class="talk-button btn-sheen" href="https://wa.me/918089500239?text=Hello%20Aqib%2C%20I%20would%20like%20to%20know%20more%20about%20your%20projects." target="_blank" rel="noreferrer">
+          <span>Request Demo on WhatsApp</span>
+          <span class="talk-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local Vendor Libraries (Three.js, GSAP, ScrollTrigger, Lenis) -->
+  <script src="assets/vendor/three.min.js" defer></script>
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

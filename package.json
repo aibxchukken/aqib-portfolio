@@ -1,0 +1,17 @@
+{
+  "name": "aqib-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Mohammed Aqib — Single-page 3D creative portfolio (index.html)",
+  "scripts": {
+    "build:vendor": "node -e \"const fs=require('fs'),esbuild=require('esbuild');fs.mkdirSync('assets/vendor',{recursive:true});fs.copyFileSync('node_modules/gsap/dist/gsap.min.js','assets/vendor/gsap.min.js');fs.copyFileSync('node_modules/gsap/dist/ScrollTrigger.min.js','assets/vendor/ScrollTrigger.min.js');fs.copyFileSync('node_modules/lenis/dist/lenis.min.js','assets/vendor/lenis.min.js');esbuild.buildSync({stdin:{contents:'import * as THREE from \\\"three\\\"; window.THREE = THREE;',resolveDir:process.cwd(),loader:'js'},bundle:true,minify:true,format:'iife',outfile:'assets/vendor/three.min.js'});\""
+  },
+  "dependencies": {
+    "gsap": "^3.14.2",
+    "lenis": "^1.3.17",
+    "three": "^0.183.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
