@@ -852,9 +852,16 @@ nav a.active {
 
 .about-text > p {
   margin: 0 0 16px;
-  color: rgba(233, 213, 255, 0.82);
-  font-size: 14px;
-  line-height: 1.8;
+  color: rgba(233, 213, 255, 0.84);
+  font-size: 14.5px;
+  line-height: 1.82;
+}
+
+.about-text > p.about-lead {
+  color: #f5ecff;
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.75;
 }
 
 .facts {
@@ -1543,39 +1550,93 @@ nav a.active {
 }
 
 /* Social Work */
-.social-work-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 28px;
+.social-work-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
 }
 
-.social-work-grid a {
+.social-work-heading h2 {
+  font: 600 clamp(36px, 5vw, 62px)/1.03 "Oswald", sans-serif;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: #fff;
+}
+
+.social-work-heading h2 span {
+  background: linear-gradient(90deg, #ffffff, #d8b4fe, #b995ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.social-work-heading > p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.75;
+  margin: 0;
+  max-width: 260px;
+}
+
+.social-work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 34px;
+}
+
+.work-profile-card {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 16px;
+  gap: 18px;
   padding: 24px;
   border-radius: 18px;
-  border: 1px solid rgba(185, 149, 255, 0.18);
-  background: linear-gradient(155deg, rgba(31, 16, 61, 0.62) 0%, rgba(13, 6, 27, 0.8) 100%);
+  border: 1px solid rgba(185, 149, 255, 0.2);
+  background: linear-gradient(155deg, rgba(31, 16, 61, 0.66) 0%, rgba(13, 6, 27, 0.84) 100%);
   text-decoration: none;
   color: #fff;
+  box-shadow: 0 16px 40px rgba(5, 1, 14, 0.42);
   transition: border-color 0.24s ease, box-shadow 0.24s ease;
 }
 
-.social-work-grid a:hover {
-  border-color: rgba(185, 149, 255, 0.5);
-  box-shadow: 0 18px 45px rgba(108, 18, 237, 0.3);
+.work-profile-card:hover {
+  border-color: rgba(185, 149, 255, 0.56);
+  box-shadow: 0 22px 52px rgba(108, 18, 237, 0.34);
 }
 
 .social-card-top {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
 }
 
-.social-card-top span {
+.social-card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(108, 18, 237, 0.72), rgba(168, 85, 247, 0.5));
+  border: 1px solid rgba(216, 180, 254, 0.28);
+  color: #fff;
+}
+
+.social-card-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.social-card-badge > span:last-child {
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.18em;
@@ -1587,22 +1648,58 @@ nav a.active {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
   border: 1px solid rgba(185, 149, 255, 0.25);
-  background: rgba(108, 18, 237, 0.2);
+  background: rgba(108, 18, 237, 0.22);
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.social-work-grid strong {
-  font: 500 24px/1.15 "Oswald", sans-serif;
-  display: block;
+.work-profile-card:hover .social-card-top em {
+  background: var(--purple);
+  transform: translate(2px, -2px);
 }
 
-.social-work-grid small {
+.social-card-body strong {
+  font: 500 26px/1.15 "Oswald", sans-serif;
   display: block;
-  font-size: 12px;
-  color: rgba(233, 213, 255, 0.72);
+  color: #fff;
+}
+
+.role-chip {
+  display: inline-block;
+  margin-top: 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(185, 149, 255, 0.24);
+  background: rgba(48, 0, 112, 0.5);
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #e9d5ff;
+}
+
+.role-chip-highlight {
+  border-color: rgba(232, 121, 249, 0.42);
+  background: linear-gradient(90deg, rgba(108, 18, 237, 0.55), rgba(192, 38, 211, 0.35));
+  color: #ffffff;
+}
+
+.social-card-body small {
+  display: block;
+  margin-top: 10px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: rgba(233, 213, 255, 0.76);
+}
+
+.social-card-foot {
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #d8b4fe;
 }
 
 /* Contact */
@@ -1633,25 +1730,85 @@ nav a.active {
   margin-bottom: 12px;
 }
 
-.contact-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 26px;
-  margin-top: 38px;
-  padding-top: 22px;
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 34px;
+  padding-top: 26px;
   border-top: 1px solid var(--line);
 }
 
-.contact-links a {
-  font-size: 12.5px;
-  font-weight: 500;
-  color: rgba(233, 213, 255, 0.82);
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 16px;
+  border: 1px solid rgba(185, 149, 255, 0.2);
+  background: linear-gradient(155deg, rgba(31, 16, 61, 0.65) 0%, rgba(13, 6, 27, 0.84) 100%);
+  padding: 18px;
+  color: #fff;
   text-decoration: none;
-  transition: color 0.2s ease;
+  box-shadow: 0 14px 36px rgba(5, 1, 14, 0.4);
+  transition: border-color 0.24s ease, box-shadow 0.24s ease;
 }
 
-.contact-links a:hover {
+.contact-card:hover {
+  border-color: rgba(185, 149, 255, 0.56);
+  box-shadow: 0 20px 48px rgba(108, 18, 237, 0.34);
+}
+
+.contact-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.contact-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #6c12ed, #9b5cff);
   color: #fff;
+}
+
+.contact-card-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.contact-card-head em {
+  font-style: normal;
+  font-size: 13px;
+  color: var(--purple-lavender);
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.contact-card:hover .contact-card-head em {
+  color: #fff;
+  transform: translate(2px, -2px);
+}
+
+.contact-card small {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--purple-lavender);
+  margin-bottom: 4px;
+}
+
+.contact-card strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #fff;
+  word-break: break-word;
 }
 
 /* Footer */
@@ -1789,7 +1946,8 @@ footer > a:last-child:hover {
   .hero-stage {
     padding: 0 28px;
   }
-  .skill-grid {
+  .skill-grid,
+  .contact-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .flagship-grid {
@@ -1914,6 +2072,7 @@ footer > a:last-child:hover {
   .about-heading,
   .skills-title,
   .work-heading,
+  .social-work-heading,
   .contact-inner {
     flex-direction: column;
     align-items: flex-start;
@@ -1924,6 +2083,7 @@ footer > a:last-child:hover {
   .skill-grid,
   .project-grid,
   .social-work-grid,
+  .contact-grid,
   .ila-metrics {
     grid-template-columns: 1fr;
   }

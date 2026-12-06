@@ -500,8 +500,8 @@
         { trigger: "#about", targets: "#about .section-label, #about .about-heading, #about .about-image, #about .about-text > p, #about .fact-item" },
         { trigger: "#skills", targets: "#skills .section-label, #skills .skills-title, #skills .skill-card" },
         { trigger: "#work", targets: "#work .section-label, #work .work-heading, #work .project, #work .project-flagship" },
-        { trigger: "#social-work", targets: "#social-work .section-label, #social-work .social-work-grid a" },
-        { trigger: "#contact", targets: "#contact .section-label, #contact .contact-inner > *, #contact .contact-links a" },
+        { trigger: "#social-work", targets: "#social-work .section-label, #social-work .social-work-heading, #social-work .work-profile-card" },
+        { trigger: "#contact", targets: "#contact .section-label, #contact .contact-inner > *, #contact .contact-card" },
       ];
 
       staggerGroups.forEach(({ trigger, targets }) => {
